@@ -1,0 +1,1 @@
+Va sur http://auth.com/machin et saisis l'ID de projet "toto".
